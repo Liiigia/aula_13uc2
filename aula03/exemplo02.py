@@ -1,0 +1,7 @@
+import numpy as np
+dados_salario = [2000, 2500, 3000, 3500, 4000, 30000]
+
+media = np.mean(dados_salario)
+mediana = np.mediana(dados_salario)
+print('Média: ', media)
+print('Mediana: ', mediana)
