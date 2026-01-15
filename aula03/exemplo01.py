@@ -47,3 +47,6 @@ print(f'Meidana: {mediana}')
 print(f'Q1: {q1}')
 print(f'Q2: {q2}')
 print(f'Q3: {q3}')
+
+
+print(df_planilhas_custos[df_planilhas_custos['Custo Total (R$)'] > q3])
